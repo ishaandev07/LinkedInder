@@ -1,0 +1,31 @@
+# Database
+sqlalchemy>=2.0.0
+psycopg[binary]>=3.1.0
+alembic>=1.13.0
+
+# FastAPI
+fastapi>=0.115.0
+uvicorn[standard]>=0.24.0
+python-multipart>=0.0.6
+python-jose[cryptography]>=3.3.0
+bcrypt==4.0.1
+
+# ML & NLP - Using CPU-only PyTorch (smaller download)
+--extra-index-url https://download.pytorch.org/whl/cpu
+# Use a PyTorch CPU build that is available for many Python versions — adjust if needed
+torch==2.10.0+cpu
+spacy>=3.7.0
+sentence-transformers>=2.2.2
+faiss-cpu>=1.7.4
+numpy>=1.26.0
+
+# PDF Processing
+PyPDF2>=3.0.1
+pdfplumber>=0.10.0
+
+# Utilities
+python-dotenv>=1.0.0
+pydantic>=2.0.0
+pydantic-settings>=2.0.0
+email-validator>=2.0.0
+httpx>=0.25.0
